@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=<device-width>, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        var person = {
+            name:"shraddha",
+            age:"13",
+            fav_colour:"purple",
+            fav_sport:"dogeball"
+        }
+        var fruit=["apple","banana","kiwi","mango"]
+        document.write("Person name is "+ person.name +" and age is "+ person.age +"<br>")
+        document.write("Person favourite colour is "+ person.fav_colour+"<br>")
+        document.write("fruit before pop are " + fruit.join(' __ '))
+        document.write("<br>My favorite fruit is " + fruit[2]+"<br>")
+        fruit.pop()
+        document.write("fruit after pop are " + fruit.join(" -- "))
+    </script>
+</body>
+</html>
